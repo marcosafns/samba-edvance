@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.ruff_cache
+*.egg-info
+.env
+.env.local
+tests/
+test_*.py
+*_test.py
+*.md
+.git
+.gitignore
+node_modules
